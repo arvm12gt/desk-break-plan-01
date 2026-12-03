@@ -18,7 +18,7 @@ ENTRY = (
     "D3 11:15, pre-lunch: seated twist 20 s a side, chin tucks 10 "
     "slow, calf raises 12 standing.\n"
     "D4 13:20, post-lunch slump: blade squeezes 10 x 5 s, side bends "
-    "15 s a side, eyes shut, 6 slow breaths.\n"
+    "15 s a side, palms over closed eyes, 6 slow breaths.\n"
     "D5 15:05, the 3 pm wall: wall angels 8 slow, chair hip-flexor "
     "stretch 20 s a leg, 4-7-8 breath x3.\n"
     "D6 16:40, last call: D1's neck circles + rolls again, seated "
